@@ -33,7 +33,7 @@ Here are some of the projects I'm working on:
 
 Check out my latest blog posts:
 
-- [Blog Post 1](https://dengmatet.github.io) - Summary of blog post 1.
+- [Blog Post 1](https://dengmatet.github.io) - Portfolio1.
 - [Blog Post 2](https://yourblog.com/post2) - Summary of blog post 2.
 
 Feel free to explore my repositories and reach out if you have any questions or collaboration ideas. Happy coding!
